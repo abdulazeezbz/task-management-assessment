@@ -34,7 +34,7 @@ npm install
 ```
 
 **Environment Variables:**
-Create a `.env` file in the root of the `backend` directory (you can refer to `.env.example`).
+Create a `.env` file in the root of the `backend` directory (you can copy `.env.example`).
 ```env
 DB_NAME=your_database_name
 DB_USER=your_database_username
@@ -51,12 +51,12 @@ npm start
 # or 
 node server.js
 ```
-> **Important:** Sequelize is configured to use `sequelize.sync()`. The database tables and associations (`Users` and `Tasks`) will **automatically generate** upon server boot if they do not exist!
+* Sequelize is configured to use `sequelize.sync()`. The database tables and associations (`Users` and `Tasks`) will **automatically generate** upon server boot if they do not exist!
 
-### 2. Frontend Setup (`/LeadWebPraxisTask`)
+### 2. Frontend Setup (`/Frontend`)
 Open a secondary terminal instance and navigate to the frontend directory:
 ```bash
-cd LeadWebPraxisTask
+cd Frontend
 ```
 
 **Install Dependencies:**
@@ -89,7 +89,7 @@ The backend strictly adheres to REST principles. Cross-origin requests (CORS) ar
 
 ## Security Measures
 
-This project was built with security top-of-mind, implementing standard backend safety procedures required of mid-level platforms:
+This project was built with security top-of-mind, implementing standard backend safety procedures:
 
 - **Password Hashing:** Passwords are never stored in plaintext. They are salted and one-way hashed using `bcryptjs` before insertion into the database to protect user identities.
 - **Stateless Authentication (JWT):** Successful logins generate a highly secure JSON Web Token (`jsonwebtoken`). This is passed back to the client and must be attached as a `Bearer` token on subsequent request Headers.

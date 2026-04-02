@@ -53,10 +53,10 @@ node server.js
 ```
 * Sequelize is configured to use `sequelize.sync()`. The database tables and associations (`Users` and `Tasks`) will **automatically generate** upon server boot if they do not exist!
 
-### 2. Frontend Setup (`/LeadWebPraxisTask`)
+### 2. Frontend Setup (`/Frontend`)
 Open a secondary terminal instance and navigate to the frontend directory:
 ```bash
-cd LeadWebPraxisTask
+cd Frontend
 ```
 
 **Install Dependencies:**
